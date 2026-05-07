@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .chat-message {
+    @apply max-w-[80%] rounded-2xl px-4 py-3 text-sm leading-relaxed;
+  }
+  
+  .chat-message.user {
+    @apply bg-blue-600 text-white rounded-br-md;
+  }
+  
+  .chat-message.assistant {
+    @apply bg-white text-gray-800 shadow-md border border-gray-100 rounded-bl-md;
+  }
+  
+  .property-card {
+    @apply bg-white rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow;
+  }
+}
