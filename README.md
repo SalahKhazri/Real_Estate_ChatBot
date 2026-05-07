@@ -35,8 +35,8 @@ Avant de commencer, assure-toi d’avoir installé :
 ### 1️⃣ Cloner le projet
 
 ```bash
-git clone https://github.com/ton-compte/real-estate-chatbot.git
-cd real-estate-chatbot
+git clone https://github.com/SalahKhazri/Real_Estate_ChatBot
+cd Real_Estate_ChatBot
 
 ```
 
